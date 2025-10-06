@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>YOUSSGUI - Recherche</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="search-container">
+        <!-- Titre -->
+        <h2>YOUSSGUI - Simplified Supervision</h2>
+
+        <!-- Formulaire de recherche -->
+        <form method="POST">
+            <input type="text" name="site" placeholder="Entrez le nom du site..." required>
+            <button type="submit">Rechercher</button>
+        </form>
+
+        <!-- Résultats -->
+        <div class="results">
+            {% if results %}
+                {% for router, interfaces in results.items() %}
+                    <div class="router-card">
+                        <h3>{{ router }}</h3>
+                        {% for i in interfaces %}
+                            <div class="interface-item">
+                                <strong>{{ i.interface }}</strong> : {{ i.description }}
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p style="margin-top:20px; color:#d1d1ff;">Aucun résultat trouvé pour "{{ query }}"</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* Global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #8e44ad, #3498db); /* violet clair -> bleu ciel */
+    color: #1c1c2e;
+    margin: 0;
+    padding: 0;
+}
+
+/* Login & Search container commun */
+.login-container, .search-container {
+    background-color: rgba(255,255,255,0.85);
+    border-radius: 15px;
+    padding: 30px;
+    margin: 60px auto;
+    width: 400px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+.login-container img.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* Titres */
+h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #1c1c2e;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 14px 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    background-color: rgba(255,255,255,0.95);
+    color: #1c1c2e;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #666666;
+}
+
+/* Boutons */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background-color: #8e44ad;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s all;
+}
+
+button:hover {
+    background-color: #732d91;
+    transform: translateY(-2px);
+}
+
+/* Message d'erreur */
+.error-message {
+    color: #e74c3c;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Résultats */
+.results {
+    margin-top: 30px;
+}
+
+.router-card {
+    background-color: rgba(255,255,255,0.9);
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    transition: 0.3s all;
+}
+
+.router-card:hover {
+    background-color: rgba(255,255,255,1);
+    transform: translateY(-2px);
+}
+
+.interface-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    color: #1c1c2e;
+}

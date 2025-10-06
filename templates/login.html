@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>YOUSSGUI - Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Logo -->
+        <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="Logo YOUSSGUI">
+
+        <!-- Titre -->
+        <h2>YOUSSGUI - Simplified Supervision</h2>
+
+        <!-- Message d'erreur -->
+        {% if error %}
+            <p class="error-message">{{ error }}</p>
+        {% endif %}
+
+        <!-- Formulaire -->
+        <form method="POST">
+            <input type="text" name="username" placeholder="Nom d'utilisateur" required>
+            <input type="password" name="password" placeholder="Mot de passe" required>
+            <button type="submit">Connexion</button>
+        </form>
+    </div>
+</body>
+</html>
